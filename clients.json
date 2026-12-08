@@ -1,0 +1,5 @@
+{
+  "acme":     {"active": true, "data": "clients/acme/refunds.csv"},
+  "bluebird": {"active": true, "data": "clients/bluebird/refunds.csv"},
+  "cobalt":   {"active": true, "data": "clients/cobalt/refunds.csv"}
+}
